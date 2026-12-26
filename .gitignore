@@ -1,0 +1,4 @@
+*.jar
+*.zip
+.build/
+__pycache__/

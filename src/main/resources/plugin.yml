@@ -1,0 +1,18 @@
+name: LaseSeasons
+main: ru.nightlase.seasons.LaseSeasons
+version: 1.0.0
+api-version: '26.3'
+author: NightLase
+description: Four seasons with atmospheric particles, weather and growth
+depend: [LaseCore]
+softdepend: [LaseSnow]
+commands:
+  season:
+    description: Four seasons with atmospheric particles, weather and growth
+    permission: laseseasons.view
+    usage: /season
+permissions:
+  laseseasons.view:
+    default: true
+  laseseasons.admin:
+    default: op
